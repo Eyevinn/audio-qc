@@ -4,7 +4,7 @@ CLI and library for checking EBU R128 compliance of audio files with S3 upload s
 
 ## 🚀 Quick Start with Open Source Cloud
 
-**Get started instantly without any setup!** This service is available in [Open Source Cloud](https://app.osaas.io/browse/eyevinn-audio-qc) - no need to install dependencies, configure Docker, or manage infrastructure.
+**Get started instantly without any setup!** This service is available in [Open Source Cloud](https://www.liivo.ai/service/eyevinn-audio-qc.html) - no need to install dependencies, configure Docker, or manage infrastructure.
 
 ```bash
 # Set your OSC access token
@@ -29,7 +29,7 @@ npx @osaas/cli create eyevinn-audio-qc my-job \
 - Pay-per-use pricing
 - Perfect for testing, prototyping, or production workloads
 
-[**👉 Try it now at app.osaas.io**](https://app.osaas.io/browse/eyevinn-audio-qc)
+[**👉 Try it now at https://cloud.liivo.ai/**](https://www.liivo.ai/service/eyevinn-audio-qc.html)
 
 ## Features
 
